@@ -1,0 +1,24 @@
+# Python and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+code/.env
+
+# Challenge data and generated artifacts
+dataset/
+data/
+output.csv
+*.zip
+agent-trace/
+log.txt
+code/cache/
+code/evaluation/*.jsonl
+code/evaluation/sample_predictions.csv
+code/evaluation/checkpoints/
+code/evaluation/traces/
+code/evaluation/sample_evaluation.md
